@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hawana</title>
+  
+  <!-- CSS links -->
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap';">
+  <link rel="stylesheet" href="style1.css"/>
+
+</head>
+
+<body>
+  <!--Header Start-->
+  <header>
+    <div id="navbar">
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about us">About us</a></li>
+          <li><a href="#log in">Log in</a></li>
+          <li><a href="#privacy policy">Privacy policy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+    
+      <!-- زر الوضع الليلي -->
+      <button class="toggle-button" onclick="toggleDarkMode()">الوضع الليلي</button>
+    </div>
+  </header>
+  <!--Header End-->
+
+
+
+  <div class="search-box">
+    <input type="text" placeholder="ابحث عن شقة...">
+    <button><i class="fa fa-search"></i></button>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- الصورة الرئيسية -->
+  <section class="hero">
+    <img src="photo_5771508835855485837_x (2).jpg" alt="صورة رئيسية" class="hero-img">
+    <h1>Hawana</h1>
+    <p>اهلا بكم في موقعنا</p>
+    </section>
+
+
+
+
+
+
+
+
+
+  <!-- قسم الشقق -->
+  <section id="home" class="apartments">
+    <h2>شققنا المعروضة</h2>
+    <div class="apartment-list">
+      <div class="apartment-card">
+        <img src="WhatsApp Image 2025-04-13 at 20.53.52_2982bf72.jpg" alt="شقة 1">
+        <h3>المندره</h3>
+        <p>مساحة: 150 متر²</p>
+        <p>السعر 8000 جنيه</p>
+        <p>حمام و2 غرف نوم و صاله</p>
+        <a href="details1.html" class="more-btn">المزيد</a>
+      </div>
+
+      <div class="apartment-card">
+        <img src="WhatsApp Image 2025-04-13 at 21.00.56_7223b596.jpg" alt="شقة 2">
+        <h3>محمد نجيب</h3>
+        <p>مساحة: 200 متر²</p>
+        <p>السعر: 6,000 جنيه</p>
+        <p>صاله و 2 حمام و 3 اوضه</p>
+        <a href="details3.html" class="more-btn">المزيد</a>
+      </div>
+
+      <div class="apartment-card">
+        <img src="0af81d5b-e50c-40b9-9557-cc866a3f2da5.jpeg" alt="شقة 3">
+        <h3>المنشيه</h3>
+        <p>مساحة: 120 متر²</p>
+        <p>السعر: 1,1,000 جنيه</p>
+        <p>صاله 2 حمام و3 غرف نوم</p>
+        <a href="details12.html" class="more-btn">المزيد</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript -->
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
